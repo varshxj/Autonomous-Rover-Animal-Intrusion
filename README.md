@@ -84,8 +84,7 @@ Autonomous-Rover-Animal-Intrusion-Detection
 ├── requirements.txt
 ├── Block_Diagram.jpg
 │
-├── Report
-│   └── Final_Project_Report.docx
+├── Final_Project_Report.docx
 │
 ├── Code
 │   └── autonomous_rover_for_animal_intrusion.py
