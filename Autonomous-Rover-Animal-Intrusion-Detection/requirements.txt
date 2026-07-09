@@ -1,0 +1,7 @@
+numpy
+opencv-python
+imutils
+picamera2
+gpiozero
+RPi.GPIO
+blynklib
